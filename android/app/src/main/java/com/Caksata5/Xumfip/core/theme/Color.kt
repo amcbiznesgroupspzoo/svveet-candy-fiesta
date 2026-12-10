@@ -1,0 +1,26 @@
+package com.Caksata5.Xumfip.core.theme
+
+import androidx.compose.ui.graphics.Color
+
+val FiestaBackground = Color(0xFFFFF0F5)
+val FiestaSurface = Color(0xFFFFFFFF)
+val FiestaSurfaceAlt = Color(0xFFF8E8F0)
+val FiestaSurfaceSunken = Color(0xFFFFE0EB)
+val FiestaLocked = Color(0xFFF2E4EC)
+val FiestaPrimary = Color(0xFFFF69B4)
+val FiestaSecondary = Color(0xFF9B59B6)
+val SplashTop = Color(0xFF2E1226)
+val SplashMid = Color(0xFF5A1F4A)
+val SplashBottom = Color(0xFF9B59B6)
+val SplashText = Color(0xFFF8E8F0)
+val TextPrimary = Color(0xFF3A2232)
+val TextSecondary = Color(0xFF7A5C6E)
+val TextOnAccent = Color(0xFFFFFFFF)
+val FiestaSuccess = Color(0xFF2EC4A6)
+val FiestaDanger = Color(0xFFE4572E)
+val StarGold = Color(0xFFFFD166)
+val CandyStrawberry = Color(0xFFFF4D73)
+val CandyLemon = Color(0xFFFFC93C)
+val CandyMint = Color(0xFF4ED9A4)
+val CandyBlueberry = Color(0xFF4D9DFF)
+val CandyOrchid = Color(0xFFB36BE8)

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Svveet Candy Fiesta</string>
+
+    <string name="splash_title">SVVEET CANDY FIESTA</string>
+    <string name="splash_subtitle">SWAP · CHAIN · CELEBRATE</string>
+    <string name="splash_loading">LOADING THE FIESTA...</string>
+    <string name="cd_logo">Svveet Candy Fiesta emblem</string>
+
+    <string name="cta_play">PLAY</string>
+    <string name="cta_play_now">PLAY NOW</string>
+    <string name="cta_play_again">PLAY AGAIN</string>
+    <string name="cta_next_stage">NEXT STAGE</string>
+    <string name="cta_menu">MENU</string>
+    <string name="cta_resume">RESUME</string>
+    <string name="cta_restart">RESTART</string>
+    <string name="cta_claim">CLAIM</string>
+    <string name="cta_close">CLOSE</string>
+    <string name="cta_reset">RESET PROGRESS</string>
+    <string name="cta_reset_confirm">RESET</string>
+    <string name="cta_shuffle">SHUFFLE</string>
+    <string name="cta_hint">HINT</string>
+
+    <string name="menu_title">SVVEET CANDY FIESTA</string>
+    <string name="menu_stage_line">STAGE %1$d · %2$d CANDIES PER ORDER</string>
+    <string name="menu_levels">LEVELS</string>
+    <string name="menu_missions">MISSIONS</string>
+    <string name="menu_collection">COLLECTION</string>
+    <string name="menu_tutorial">TUTORIAL</string>
+    <string name="menu_settings">SETTINGS</string>
+    <string name="menu_levels_sub">%1$d/%2$d CLEARED</string>
+    <string name="menu_missions_sub">%1$d/%2$d DONE</string>
+    <string name="menu_collection_sub">%1$d/%2$d CARDS</string>
+    <string name="menu_tutorial_sub">LEARN THE SWAP</string>
+    <string name="menu_settings_sub">FOUR FIESTA OPTIONS</string>
+    <string name="stat_best_score">BEST SCORE</string>
+    <string name="stat_stars">STARS</string>
+    <string name="disclaimer">18+ · VIRTUAL CONFETTI COINS ONLY · NO REAL MONEY</string>
+    <string name="cd_home_mark">Fiesta hub mark</string>
+    <string name="cd_coins">Confetti coins</string>
+
+    <string name="tutorial_title">TUTORIAL</string>
+    <string name="tutorial_step_one_title">SWAP TWO NEIGHBOURS</string>
+    <string name="tutorial_step_one_text">TAP A CANDY, THEN TAP THE ONE NEXT TO IT</string>
+    <string name="tutorial_step_two_title">MAKE A CHAIN OF THREE</string>
+    <string name="tutorial_step_two_text">THREE OR MORE IN A LINE CLEAR THE BOARD</string>
+    <string name="tutorial_step_three_title">CANDIES FALL AND CHAIN AGAIN</string>
+    <string name="tutorial_step_three_text">EVERY EXTRA CASCADE LAYER PAYS MORE</string>
+    <string name="tutorial_step_four_title">SERVE THE FIESTA ORDERS</string>
+    <string name="tutorial_step_four_text">FINISH AN ORDER AND THE NEXT ONE SLIDES IN</string>
+
+    <string name="levels_title">LEVELS</string>
+    <string name="counter_pair">%1$d/%2$d</string>
+    <string name="cd_stage">Stage %1$d</string>
+    <string name="state_locked">Locked</string>
+    <string name="state_unlocked">Unlocked</string>
+    <string name="state_cleared">Cleared</string>
+    <string name="state_selected">Selected</string>
+    <string name="state_on">On</string>
+    <string name="state_off">Off</string>
+
+    <string name="game_stage">STAGE %1$d</string>
+    <string name="game_clock">FIESTA CLOCK %1$s</string>
+    <string name="game_moves">MOVES %1$d</string>
+    <string name="game_strikes">STRIKES %1$d/%2$d</string>
+    <string name="game_streak">STREAK x%1$s</string>
+    <string name="game_hint_tap">TAP A CANDY, THEN A NEIGHBOUR TO SWAP</string>
+    <string name="game_hint_drag">DRAG A CANDY ONTO ITS NEIGHBOUR</string>
+    <string name="game_reshuffle">NO MOVES LEFT - RESHUFFLING</string>
+    <string name="game_free_shuffles">FREE %1$d</string>
+    <string name="game_orders">FIESTA ORDERS</string>
+    <string name="cd_pause">Pause the stage</string>
+    <string name="cd_candy">%1$s candy</string>
+    <string name="score_gain">+%1$s</string>
+
+    <string name="candy_strawberry">STRAWBERRY DROP</string>
+    <string name="candy_lemon">LEMON CHEW</string>
+    <string name="candy_mint">MINT JELLY</string>
+    <string name="candy_blueberry">BLUEBERRY GUM</string>
+    <string name="candy_orchid">ORCHID LOLLY</string>
+
+    <string name="result_served">FIESTA SERVED!</string>
+    <string name="result_out_of_swaps">OUT OF SWAPS</string>
+    <string name="result_spilled">CANDY SPILLED</string>
+    <string name="result_music_stopped">THE MUSIC STOPPED</string>
+    <string name="result_score">SCORE</string>
+    <string name="result_orders">ORDERS SERVED</string>
+    <string name="result_cascade">BEST CASCADE</string>
+    <string name="result_reward">+%1$s CONFETTI COINS</string>
+    <string name="result_new_best">NEW BEST!</string>
+    <string name="result_mission_done">MISSION COMPLETE · %1$s</string>
+    <string name="result_card_unlocked">CARD UNWRAPPED · %1$s</string>
+
+    <string name="collection_title">COLLECTION</string>
+    <string name="collection_sets">SETS COMPLETE %1$d/%2$d · EACH SET GRANTS ONE FREE SHUFFLE PER STAGE</string>
+    <string name="collection_empty">NOTHING UNWRAPPED YET - PLAY A STAGE TO FILL THE SHELF</string>
+    <string name="collection_progress">%1$d/%2$d COLLECTED</string>
+
+    <string name="card_strawberry_drop_name">STRAWBERRY DROP</string>
+    <string name="card_strawberry_drop_flavour">The first sweet off the fiesta table</string>
+    <string name="card_strawberry_drop_goal">CLEAR 40 STRAWBERRY DROPS</string>
+    <string name="card_lemon_chew_name">LEMON CHEW</string>
+    <string name="card_lemon_chew_flavour">Sharp enough to wake the whole party</string>
+    <string name="card_lemon_chew_goal">CLEAR 60 LEMON CHEWS</string>
+    <string name="card_mint_jelly_name">MINT JELLY</string>
+    <string name="card_mint_jelly_flavour">Cool green wobble between two cascades</string>
+    <string name="card_mint_jelly_goal">CLEAR 80 MINT JELLIES</string>
+    <string name="card_blueberry_gum_name">BLUEBERRY GUM</string>
+    <string name="card_blueberry_gum_flavour">Stretches further than any order asks</string>
+    <string name="card_blueberry_gum_goal">CLEAR 100 BLUEBERRY GUMS</string>
+    <string name="card_orchid_lolly_name">ORCHID LOLLY</string>
+    <string name="card_orchid_lolly_flavour">The rarest ribbon on the sweet shelf</string>
+    <string name="card_orchid_lolly_goal">CLEAR 120 ORCHID LOLLIES</string>
+    <string name="card_double_drop_name">DOUBLE DROP</string>
+    <string name="card_double_drop_flavour">Proof that one swap can pay twice</string>
+    <string name="card_double_drop_goal">TRIGGER 10 CASCADES OF DEPTH 2</string>
+    <string name="card_striped_chew_name">STRIPED CHEW</string>
+    <string name="card_striped_chew_flavour">Wipes a whole lane of the fiesta table</string>
+    <string name="card_striped_chew_goal">MAKE 5 STRIPED CHEWS</string>
+    <string name="card_pinata_star_name">PINATA STAR</string>
+    <string name="card_pinata_star_flavour">Bursts and takes one colour with it</string>
+    <string name="card_pinata_star_goal">MAKE 3 PINATA STARS</string>
+    <string name="card_cascade_crown_name">CASCADE CROWN</string>
+    <string name="card_cascade_crown_flavour">Awarded for a five layer avalanche</string>
+    <string name="card_cascade_crown_goal">REACH A CASCADE OF DEPTH 5</string>
+    <string name="card_fiesta_ribbon_name">FIESTA RIBBON</string>
+    <string name="card_fiesta_ribbon_flavour">Tied around the thirtieth served order</string>
+    <string name="card_fiesta_ribbon_goal">SERVE 30 FIESTA ORDERS</string>
+
+    <string name="missions_title">MISSIONS</string>
+    <string name="mission_reward">%1$d COINS</string>
+    <string name="mission_claimed">CLAIMED</string>
+    <string name="mission_sweet_start_name">SWEET START</string>
+    <string name="mission_sweet_start_goal">CLEAR 120 CANDIES OF ANY COLOUR</string>
+    <string name="mission_chain_reaction_name">CHAIN REACTION</string>
+    <string name="mission_chain_reaction_goal">TRIGGER A CASCADE OF DEPTH 4</string>
+    <string name="mission_order_up_name">ORDER UP</string>
+    <string name="mission_order_up_goal">SERVE 12 FIESTA ORDERS</string>
+    <string name="mission_clean_sweep_name">CLEAN SWEEP</string>
+    <string name="mission_clean_sweep_goal">CLEAR A STAGE WITH 5 MOVES LEFT</string>
+    <string name="mission_party_trick_name">PARTY TRICK</string>
+    <string name="mission_party_trick_goal">MAKE FOUR PINATA STARS</string>
+    <string name="mission_streak_master_name">STREAK MASTER</string>
+    <string name="mission_streak_master_goal">REACH STREAK x5 IN ONE STAGE</string>
+
+    <string name="settings_title">SETTINGS</string>
+    <string name="setting_swap_input">SWAP INPUT</string>
+    <string name="option_tap_tap">TAP TAP</string>
+    <string name="option_drag">DRAG</string>
+    <string name="setting_motion">MOTION</string>
+    <string name="option_full">FULL</string>
+    <string name="option_reduced">REDUCED</string>
+    <string name="setting_idle_hint">IDLE HINT</string>
+    <string name="setting_colour_markers">COLOUR MARKERS</string>
+    <string name="option_on">ON</string>
+    <string name="option_off">OFF</string>
+    <string name="setting_swap_input_note">CHOOSE HOW A SWAP IS ENTERED ON THE BOARD</string>
+    <string name="setting_motion_note">SHORTEN CLEAR EFFECTS AND DROP THE CONFETTI LAYER</string>
+    <string name="setting_idle_hint_note">HIGHLIGHT ONE VALID SWAP AFTER FIVE QUIET SECONDS</string>
+    <string name="setting_colour_markers_note">DRAW A GLYPH ON EVERY CANDY FOR COLOUR BLIND PLAY</string>
+    <string name="reset_title">RESET THE FIESTA?</string>
+    <string name="reset_text">STARS, STAGES, COINS, CARDS AND MISSIONS WILL BE WIPED</string>
+
+    <string name="pause_title">FIESTA PAUSED</string>
+    <string name="pause_text">THE CLOCK AND THE BOARD ARE ON HOLD</string>
+</resources>
